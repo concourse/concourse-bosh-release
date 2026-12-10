@@ -2,11 +2,11 @@ btrfs/btrfs-tools-4.4.tar.gz:
   size: 3062268
   object_id: 9c8e0f55-d9e0-4a6a-51f3-1b175f3b2551
   sha: 94279d010ebd4829396af9212f9c1e73e75d914e
-concourse/concourse-8.3.4+dev.1796867663.c1e869ded.linux.amd64.tgz:
-  size: 1002500957
-  object_id: 4e00ba9f-943f-427c-5b9e-5e71f5a63567
-  sha: sha256:30145dc056f42a86541fdedc9103b274c96e6a98f41ce1671e01869405349406
-concourse/concourse-8.3.4+dev.1796867663.c1e869ded.windows.amd64.zip:
-  size: 279690906
-  object_id: a9cf4792-766f-4949-5511-18b74b040d58
-  sha: sha256:ddeecd9dd64b271d07f433527ca063a80535028247ff44d0943c3bb179e6c43d
+concourse/concourse-8.3.4+dev.1796869350.c1e869ded.linux.amd64.tgz:
+  size: 1002502299
+  object_id: 144805b3-e63a-4041-40b6-3254e1bb62aa
+  sha: sha256:390c18e0848f675f1cbbaa36ffe25c0a746128d2d219645b05bdf24afa8c11db
+concourse/concourse-8.3.4+dev.1796869350.c1e869ded.windows.amd64.zip:
+  size: 279692855
+  object_id: 9414ec52-9d8b-450a-5841-2c5496e50737
+  sha: sha256:6fc5a7c9140bcb6b930ff413c58f91ebf3481b88cd4f2c7c216db8ad59643a39
